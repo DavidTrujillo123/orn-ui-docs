@@ -54,6 +54,38 @@ export const CHANGE_KIND_ORDER: ChangeKind[] = ['breaking', 'added', 'fixed', 'c
 
 export const releases: Release[] = [
   {
+    version: '0.3.2',
+    date: '2026-12-07',
+    since: '0.3.1',
+    summary: {
+      en: 'Bigger text no longer gets clipped: Typography and KeyValueRow scale their line height when you pass a larger `fontSize`.',
+      es: 'El texto agrandado ya no se recorta: Typography y KeyValueRow ajustan su interlineado cuando pasas un `fontSize` mayor.',
+    },
+    changes: {
+      fixed: [
+        {
+          component: 'Typography',
+          page: '/typography',
+          items: [
+            {
+              en: 'A `fontSize` in `style` without a `lineHeight` clipped the top of the glyphs, because the line kept the token height. The line now scales with the variant’s own ratio (Title 1.25×, Body ≈1.43×…); a `lineHeight` you pass still wins.',
+              es: 'Un `fontSize` en `style` sin `lineHeight` recortaba la parte de arriba de las letras, porque la línea conservaba el alto del token. Ahora la línea escala con la proporción de la variante (Title 1.25×, Body ≈1.43×…); un `lineHeight` que pases sigue mandando.',
+            },
+          ],
+        },
+        {
+          component: 'KeyValueRow',
+          items: [
+            {
+              en: 'Same fix for `labelStyle` and `valueStyle`: a large total (`fontSize: 20`) no longer gets cut at the top of the row.',
+              es: 'Mismo arreglo para `labelStyle` y `valueStyle`: un total grande (`fontSize: 20`) ya no se corta arriba en la fila.',
+            },
+          ],
+        },
+      ],
+    },
+  },
+  {
     version: '0.3.0',
     date: '2026-11-14',
     since: '0.2.10',

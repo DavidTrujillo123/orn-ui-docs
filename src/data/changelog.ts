@@ -54,6 +54,28 @@ export const CHANGE_KIND_ORDER: ChangeKind[] = ['breaking', 'added', 'fixed', 'c
 
 export const releases: Release[] = [
   {
+    version: '0.3.3',
+    date: '2026-12-08',
+    since: '0.3.2',
+    summary: {
+      en: 'Screen readers can reach the Alert buttons again.',
+      es: 'Los lectores de pantalla vuelven a llegar a los botones de Alert.',
+    },
+    changes: {
+      fixed: [
+        {
+          component: 'Alert',
+          items: [
+            {
+              en: 'On iOS the whole dialog was read as one element (title, message and buttons together), so VoiceOver users could not pick a button. The title and each button are now separate elements; tapping the backdrop still dismisses, a tap on the card does not, and the VoiceOver escape gesture still closes it.',
+              es: 'En iOS el diálogo entero se leía como un solo elemento (título, mensaje y botones juntos), así que con VoiceOver no se podía elegir un botón. Ahora el título y cada botón son elementos aparte; tocar el fondo sigue cerrando, tocar la tarjeta no, y el gesto de escape de VoiceOver sigue cerrándolo.',
+            },
+          ],
+        },
+      ],
+    },
+  },
+  {
     version: '0.3.2',
     date: '2026-12-07',
     since: '0.3.1',

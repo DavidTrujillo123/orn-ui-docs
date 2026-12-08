@@ -27,8 +27,11 @@
     "format": {
       "description": "Formatea la fecha del campo."
     },
+    "presentation": {
+      "description": "Dónde se abre el calendario: 'modal' es una tarjeta centrada sobre la pantalla, 'sheet' un BottomSheet desde el borde inferior (más cerca del pulgar, y el formulario sigue visible arriba)."
+    },
     "modalTitle": {
-      "description": "Título del modal del calendario."
+      "description": "Título del modal o de la hoja del calendario."
     },
     "mode": {
       "description": "'single' elige una fecha; 'range' elige un intervalo con dos toques."

@@ -54,6 +54,61 @@ export const CHANGE_KIND_ORDER: ChangeKind[] = ['breaking', 'added', 'fixed', 'c
 
 export const releases: Release[] = [
   {
+    version: '0.3.5',
+    date: '2026-12-08',
+    since: '0.3.4',
+    summary: {
+      en: 'DateField can open its calendar in a BottomSheet.',
+      es: 'DateField puede abrir su calendario en un BottomSheet.',
+    },
+    changes: {
+      added: [
+        {
+          component: 'DateField',
+          items: [
+            {
+              en: '`presentation="sheet"`: the calendar rises from the bottom edge in a BottomSheet instead of a centered card, closer to the thumb and with the form still visible above it. The default stays `"modal"`.',
+              es: '`presentation="sheet"`: el calendario sube desde el borde inferior en un BottomSheet en lugar de una tarjeta centrada, más cerca del pulgar y con el formulario visible arriba. El valor por defecto sigue siendo `"modal"`.',
+            },
+          ],
+        },
+      ],
+    },
+  },
+  {
+    version: '0.3.4',
+    date: '2026-12-08',
+    since: '0.3.3',
+    summary: {
+      en: 'Wizard: Back on the first step with onExit, and no blank band after the keyboard closes on iOS.',
+      es: 'Wizard: Atrás en el primer paso con onExit, y sin franja vacía al cerrar el teclado en iOS.',
+    },
+    changes: {
+      added: [
+        {
+          component: 'Wizard',
+          items: [
+            {
+              en: '`onExit`: shows Back on the first step too, where it leaves the flow (navigate back, confirm discarding). Without it the first step still has no Back button.',
+              es: '`onExit`: muestra Atrás también en el primer paso, donde sale del flujo (volver de pantalla, confirmar descartar). Sin ella el primer paso sigue sin botón Atrás.',
+            },
+          ],
+        },
+      ],
+      fixed: [
+        {
+          component: 'Wizard',
+          items: [
+            {
+              en: 'On iOS, scrolling to the end of a step with the keyboard open and then closing it left a blank band the height of the keyboard above the buttons until the next drag. The content now settles back to its end when the keyboard hides.',
+              es: 'En iOS, bajar hasta el final de un paso con el teclado abierto y luego cerrarlo dejaba una franja vacía del alto del teclado sobre los botones hasta el siguiente arrastre. Ahora el contenido vuelve a su final al cerrarse el teclado.',
+            },
+          ],
+        },
+      ],
+    },
+  },
+  {
     version: '0.3.3',
     date: '2026-12-08',
     since: '0.3.2',

@@ -43,6 +43,9 @@
     "onFinish": {
       "description": "Se llama al tocar el botón de finalizar en el último paso."
     },
+    "onExit": {
+      "description": "Muestra el botón de volver también en el primer paso, donde sale del flujo (volver de pantalla, confirmar descartar). Sin ella, el primer paso no tiene botón de volver."
+    },
     "orientation": {
       "description": "Disposición del indicador de pasos: en fila o en columna."
     },
@@ -50,7 +53,7 @@
       "description": "Lo que muestra el círculo de un paso completado: un check o su número."
     },
     "backLabel": {
-      "description": "Texto del botón de volver (oculto en el primer paso)."
+      "description": "Texto del botón de volver (en el primer paso solo con `onExit`)."
     },
     "nextLabel": {
       "description": "Texto del botón de siguiente."
